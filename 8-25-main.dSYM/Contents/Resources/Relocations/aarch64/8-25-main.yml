@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/justin/Desktop/210-lab-2/8-25-main'
+relocations:     []
+...
